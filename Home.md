@@ -1,5 +1,7 @@
 **Welcome to the Rijam's Mod wiki!**
 
+Feel free to ask questions in [Rijam's Discord Server](https://discord.gg/t63JzNHzvu)
+
 Here is what the mod adds!
 
 _This wiki is a work in progress_
