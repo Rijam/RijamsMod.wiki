@@ -96,5 +96,5 @@ _Items in Italics denote a modded item_
 * **_Odd Device_** | Crafted from 5 Iron/Lead Bars, 2 Shadow Scales/Tissue Samples, and 1 Glass | Player receives 2g
 * **_Blank Display_** | Crafted 5 Silver/Tungsten Bars, 1 Lens, and 2 Glass | The Interstellar Traveler will sell _Information Displays_
 * **_Bread and Jelly_** | Dropped from _Dark Soldiers_ (0.1% chance) | The Interstellar Traveler will sell _Rye Jam_ | This quest is not required for all quests to be considered completed.
-* **_Teleportation Core_** | Dropped from Chaos Elementals and _Spectral Elementals_ from _Consolaria_ (5% chance) | The Interstellar Traveler will sell the Rod of Discord
+* **_Teleportation Core_** | Dropped from Chaos Elementals, Enchanted Swords, and _Spectral Elementals_ from _Consolaria_ (5% chance) | The Interstellar Traveler will sell the Rod of Discord
 * **_Magic Oxygenizer_** | Crafted from 3 Hallowed Bars, 1 Cloud in a Bottle, and 1 Pixie Dust | The Interstellar Traveler will sell the _Breathing Pack_
