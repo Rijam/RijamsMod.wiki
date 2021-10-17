@@ -69,6 +69,32 @@ _Items in Italics denote a modded item_
 * **Radar** | 5g | Always
 * **Metal Detector** | 5g | Always
 * **Tally Counter** | 5g| After Skeletron has been defeated
-* **_Life Display_** | 10s | After the _Blank Display_ quests has been completed
-* **_Life Display_** | 10s | After the _Blank Display_ quests has been completed
-* **_Life Display_** | 10s | After the _Blank Display_ quests has been completed
+* **_Life Display_** | 10s | After the _Blank Display_ quest has been completed
+* **_Mana Display_** | 10s | After the _Blank Display_ quest has been completed
+* **_Defense Display_** | 10s | After the _Blank Display_ quest has been completed
+* **_Movement Display_** | 10s | After the _Blank Display_ quest has been completed
+* **_Damage Display_** | 10s | After the _Blank Display_ quest has been completed
+* **_Critical Hit Display_** | 10s | After the _Blank Display_ quest has been completed
+* **_Summons Display_** | 10s | After the _Blank Display_ quest has been completed
+* **_Information Anchor_** | 50s | If the player has a _Information Interface_ in their inventory
+* **Rod of Discord** | 50g | After the _Teleportation Core_ quest has been completed
+* **_Rye Jam_** | 20g | After the _Bread and Jelly_ quest has been completed
+* **_Breathing Pack_** | 10g | After the _Magic Oxygenizer_ quest has been completed
+* **_Interstellar Helmet_** | 5g | At night during a first quarter or waxing gibbous
+* **_Interstellar Chestplate_** | 5g | Always
+* **_Interstellar Leggings_** | 5g | Always
+* **_Music Box (Outer Storage Warehouse)_** | 5g | Always
+
+## Quests
+The Interstellar Traveler has a quest option. The player must find or craft a special item and give it to the Interstellar Traveler.
+All quest items are Amber rarity and have text in their tooltips.
+
+Quest Item, How to get, Effect, Extra info
+
+_Items in Italics denote a modded item_
+
+* **_Odd Device_** | Crafted from 5 Iron/Lead Bars, 2 Shadow Scales/Tissue Samples, and 1 Glass | Player receives 2g
+* **_Blank Display_** | Crafted 5 Silver/Tungsten Bars, 1 Lens, and 2 Glass | The Interstellar Traveler will sell _Information Displays_
+* **_Bread and Jelly_** | Dropped from _Dark Soldiers_ (0.1% chance) | The Interstellar Traveler will sell _Rye Jam_ | This quest is not required for all quests to be considered completed.
+* **_Teleportation Core_** | Dropped from Chaos Elementals and _Spectral Elementals_ from _Consolaria_ (5% chance) | The Interstellar Traveler will sell the Rod of Discord
+* **_Magic Oxygenizer_** | Crafted from 3 Hallowed Bars, 1 Cloud in a Bottle, and 1 Pixie Dust | The Interstellar Traveler will sell the _Breathing Pack_
