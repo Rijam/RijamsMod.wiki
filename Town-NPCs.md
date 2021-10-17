@@ -33,7 +33,7 @@ _Items in Italics denote a modded item_
 * **Snow Cloud** | 90c | Always
 * **Giant Harpy Feather** | 12g 50s | Always
 * **Ice Feather** | 12g 50s | Hardmode
-* **_Fortress Harpy Feather_** | 12g 50s | Hardmode
+* **_Fortress Harpy Feather_** | 12g 50s | Hardmode | _Qwerty's Bosses and Items_
 * **Fire Feather** | 12g 50s | After any Mechanical Boss has been defeated
 * **Bone Feather** | 12g 50s | After Plantera has been defeated
 * **_Giant Red Harpy Feather_** | 12g 50s | After Golem has been defeated
