@@ -69,6 +69,9 @@ _Items in Italics denote a modded item_
 * **Radar** | 5g | Always
 * **Metal Detector** | 5g | Always
 * **Tally Counter** | 5g| After Skeletron has been defeated
+* **Lifeform Analyzer** | 5g 50s | If there are 5 or more Town NPCs present
+* **DPS Meter** | 5g 50s | If there are 5 or more Town NPCs present
+* **Stopwatch** | 5g 50s | If there are 5 or more Town NPCs present
 * **_Life Display_** | 10s | After the _Blank Display_ quest has been completed
 * **_Mana Display_** | 10s | After the _Blank Display_ quest has been completed
 * **_Defense Display_** | 10s | After the _Blank Display_ quest has been completed
