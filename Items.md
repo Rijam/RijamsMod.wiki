@@ -149,6 +149,12 @@ These items are not accessories
 * Giant Red Harpy Feather
 * Sun Essence
 
+# Dyes
+
+* Beam Dye
+* Orange Beam Dye
+* Yella Dye
+
 # Quest items
 
 * Odd Device
