@@ -58,6 +58,16 @@ There are currently 21 new weapons. 3 Melee, 8 Ranged, 4 Magic, 6 Summoner.
 * Spike Trap Staff
 * Super Spike Trap Staff
 
+# Ammo
+
+* Basic Dart
+* Endless Dart Case
+* Chlorophyte Dart
+* Endless Rocket Box
+* Spectre Dart
+* Shroomite Dart
+* Luminite Dart
+
 # Accessories
 
 There are currently 16 new accessories.
