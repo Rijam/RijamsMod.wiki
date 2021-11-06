@@ -8,7 +8,7 @@ There are currently 21 new weapons. 3 Melee, 8 Ranged, 4 Magic, 6 Summoner.
 * Stabby Shiv
 * Frosty Shiv
 
-## Yoyos
+### Yoyos
 
 * Solyo
 
@@ -25,7 +25,7 @@ There are currently 21 new weapons. 3 Melee, 8 Ranged, 4 Magic, 6 Summoner.
 * Interstellar SMG
 * Interstellar Carbine
 
-### Darts
+### Dart weapons
 
 * Dart Machine Gun
 * Semi-Auto Dart Sniper
