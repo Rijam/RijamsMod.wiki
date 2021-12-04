@@ -1,5 +1,5 @@
 # Weapons
-There are currently 21 new weapons. 3 Melee, 8 Ranged, 4 Magic, 6 Summoner.
+There are currently 24 new weapons. 3 Melee, 8 Ranged, 6 Magic, 7 Summoner.
 
 ## Melee
 
@@ -44,6 +44,10 @@ There are currently 21 new weapons. 3 Melee, 8 Ranged, 4 Magic, 6 Summoner.
 ### Magic Guns
 * Plasma Rifle
 
+### Wands/Staves
+* Hot Stick
+* Cresceptre
+
 ## Summon
 
 ### Minions
@@ -71,7 +75,7 @@ There are currently 21 new weapons. 3 Melee, 8 Ranged, 4 Magic, 6 Summoner.
 
 # Accessories
 
-There are currently 16 new accessories.
+There are currently 18 new accessories.
 
 ## Movement
 
@@ -98,6 +102,7 @@ There are currently 16 new accessories.
 
 * Small Glow Ring
 * Large Glow Ring
+* Burglar's Ring
 * Summoner's Glove
 * Breathing Pack
 
@@ -176,9 +181,9 @@ These items are not accessories
 
 # Other
 
-* Fisherman (caught NPC) [Unobtainable]
-* Harpy (caught NPC) [Unobtainable]
-* Interstellar Traveler (caught NPC) [Unobtainable]
+* Fisherman (caught NPC)
+* Harpy (caught NPC)
+* Interstellar Traveler (caught NPC)
 * Debug - Display States
 * Debug - Odd Device Quest
 * Debug - Blank Display Quest
