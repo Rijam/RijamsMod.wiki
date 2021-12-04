@@ -84,3 +84,6 @@ _Items in Italics denote a modded item_
 * **Skeleton Merchant** | **Bone Sword** | 4g 50s | Always
 * **Skeleton Merchant** | **Bone Pickaxe** | 7g 50s | Always
 * **Traveling Merchant** | **_Strange Roll_** | 1g | After Eye of Cthulhu has been defeated and 1 in 5 chance (20% chance)
+
+# Miscellaneous
+* Coal now stacks to 99.
