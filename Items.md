@@ -8,6 +8,11 @@ There are currently 24 new weapons. 3 Melee, 8 Ranged, 6 Magic, 7 Summoner.
 * Stabby Shiv
 * Frosty Shiv
 
+### Broad Swords
+
+* Timon's Axe
+* Hammer of Retribution
+
 ### Yoyos
 
 * Solyo
@@ -38,6 +43,7 @@ There are currently 24 new weapons. 3 Melee, 8 Ranged, 6 Magic, 7 Summoner.
 
 ### Tomes
 * Plumage
+* Sulfuric Incursion
 * Plumage Storm
 * The Shredder
 
@@ -47,6 +53,7 @@ There are currently 24 new weapons. 3 Melee, 8 Ranged, 6 Magic, 7 Summoner.
 ### Wands/Staves
 * Hot Stick
 * Cresceptre
+* Flower of Hailfire
 
 ## Summon
 
@@ -66,6 +73,10 @@ There are currently 24 new weapons. 3 Melee, 8 Ranged, 6 Magic, 7 Summoner.
 # Ammo
 
 * Basic Dart
+* Bloody Arrow
+* Sulfur Arrow
+* Sulfur Bullet
+* Sulfur Dart
 * Endless Dart Case
 * Chlorophyte Dart
 * Endless Rocket Box
@@ -75,10 +86,13 @@ There are currently 24 new weapons. 3 Melee, 8 Ranged, 6 Magic, 7 Summoner.
 
 # Accessories
 
-There are currently 18 new accessories.
+There are currently 28 new accessories.
 
 ## Movement
 
+* Different Bundle of Balloons
+* Too Many Balloons
+* Too Many Horseshoe Balloons
 * Guide to Proper Flight Techniques
 * Red Harpy Wings
 
@@ -89,14 +103,22 @@ There are currently 18 new accessories.
 * Hailfire Pygmy Necklace
 * Naughty List
 * Naughty Scarab
-* Assemble Assemble
+* Hailfire Pygmy Scarf
+* Destroyer Cuffs
+* Yoyo Backpack
 * Daybreak Stone
 * Daybreak Gauntlet
+* Gamut Apparatus
+* Cosmic Sorcery
+* Assemble Assemble
 
 ## Defense
 
 * Frosty Rose
 * Obsidian Frost Skull Rose
+* Gelid Skull Rose
+* Stellar Shield
+* Citadel
 
 ## Miscellaneous
 
@@ -110,6 +132,7 @@ There are currently 18 new accessories.
 
 * Pumpkin Hat
 * Dilapidated Crimson armor (set)
+* Infernic armor (set)
 * Shroomite Visor
 * Mecha armor (set) [Unobtainable]
 
@@ -123,6 +146,10 @@ There are currently 18 new accessories.
 * Interstellar Helmet
 * Interstellar Chestplate
 * Interstellar Leggings
+* Hell Trader's Hood
+* Hell Trader's Robes
+* Hell Trader's Trousers
+* Sir Slush's Top Hat
 
 # Fishing
 
@@ -136,6 +163,7 @@ See https://terrariamods.fandom.com/wiki/User:Rijam/FishermanNPC#Modded_Items fo
 # Consumables
 
 * Strange Roll
+* Flask of Sulfuric Acid
 * Rye Jam
 
 # Placeable
@@ -147,6 +175,10 @@ See https://terrariamods.fandom.com/wiki/User:Rijam/FishermanNPC#Modded_Items fo
 * Dungeon Bat Banner
 * Skeleton Gunner Banner
 * Skeleton Crossbower Banner
+* Snowman Muscle Banner
+* Sir Slush Banner
+* Sulfur Torch
+* Living Sulfur Block
 
 # Information items
 These items are not accessories
@@ -162,6 +194,8 @@ These items are not accessories
 
 # Materials
 
+* Infernic Fabric
+* Sulfur
 * Giant Red Harpy Feather
 * Sun Essence
 
@@ -171,6 +205,13 @@ These items are not accessories
 * Orange Beam Dye
 * Yella Dye
 
+# Pets
+
+* Interesting Sphere
+* Fluffalo Egg
+* Lumoth Bulb
+* LED Lumoth Bulb
+
 # Quest items
 
 * Odd Device
@@ -178,19 +219,23 @@ These items are not accessories
 * Teleportation Core
 * Magic Oxygenizer
 * Bread and Jelly
+* Prime Thruster
 
 # Other
 
 * Fisherman (caught NPC)
 * Harpy (caught NPC)
 * Interstellar Traveler (caught NPC)
+* Hell Trader (caught NPC)
 * Debug - Display States
 * Debug - Odd Device Quest
 * Debug - Blank Display Quest
 * Debug - Teleportation Core Quest
 * Debug - Rye Jam
 * Debug - Magic Oxygenizer
+* Debug - Prime Thruster
 * Debug - Interstellar Traveler Arrived Flag
+* Debug - Hell Trader Arrivable Flag
 * Debug - Saved Harpy Flag
 * Debug - Method Tester
 * Debug - Angler Quest Changer
