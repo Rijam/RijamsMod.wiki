@@ -7,8 +7,13 @@ _Items in Italics denote a modded item_
 
 * **Slime Staff** | 500 Gel, 5 Wood, 1 Fallen Star @ Any Anvil
 * **Snow Globe** | 5 Glass, 5 Snow Blocks, 5 Souls of Light, 5 Souls of Night @ Mythril Anvil
-* **Putrid Scent** | 1 Flesh Knuckles, 5 Ectoplasm @ Mythril Anvil
-* **Flesh Knuckles** | 1 Putrid Scent, 5 Ectoplasm @ Mythril Anvil
+* **Putrid Scent** | 1 Flesh Knuckles, 5 Vile Powder @ Demon Altar
+* **Flesh Knuckles** | 1 Putrid Scent, 5 Vicious Powder @ Demon Altar
+* **Band of Starpower** | 1 Panic Necklace, 5 Vile Powder @ Demon Altar
+* **Panic Necklace** | 1 Band of Starpower, 5 Vicious Powder @ Demon Altar
+* **Thorns Potion** | 1 Bottled Water, 1 Deathweed, 1 Cactus, 1 _Crawler Chelicera_, 1 Stinger @ Placed Bottle
+* **Rainbow String** | 1 White String, 1 Living Rainbow Dye @ by hand
+* **Rainbow String** | 1 White String, 1 Rainbow Hair Dye @ by hand
 
 # Enemy Drops
 The following vanilla enemies drop:
@@ -56,6 +61,7 @@ _Items in Italics denote a modded item_
 * **Merchant** | **Sharpening Station** | 10g | Hardmode
 * **Arms Dealer** | **Ammo Box** | 15g | Hardmode
 * **Witch Doctor** | **Worm Tooth** | 1s | Crimson worlds or in Hardmode
+* **Witch Doctor** | **_Crawler Chelicera_** | 1s 25c | Corruption worlds or in Hardmode
 * **Witch Doctor** | **Pygmy Necklace** | 20g | At night (Before Plantera has been defeated) | Just like the change made in 1.4.1
 * **Dye Trader** | **Red Husk** | ? | While in the Caverns layer
 * **Dye Trader** | **Orange Bloodroot** | ? | While in the Underground or Caverns layer
@@ -70,6 +76,7 @@ _Items in Italics denote a modded item_
 * **Dye Trader** | **Pink Prickly Pear** | ? | While in the Desert biome
 * **Dye Trader** | **Purple Mucus** | ? | While at the Ocean
 * **Dye Trader** | **Black Ink** | ? | While at the Ocean
+* **Dye Trader** | **Beam Dye** | ? | If the _Interstellar Traveler_ is present
 * **Demolitionist** | **Bomb Fish** | 10s | After the Angler has been rescued
 * **Demolitionist** | **Beenade** | 2s | After the Queen Been has been defeated
 * **Demolitionist** | **Molotov Cocktail** | 5s | After the Skeletron has been defeated
