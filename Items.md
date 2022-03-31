@@ -1,5 +1,5 @@
 # Weapons
-There are currently 24 new weapons. 3 Melee, 8 Ranged, 6 Magic, 7 Summoner.
+There are currently 27 new weapons. 5 Melee, 8 Ranged, 7 Magic, 7 Summoner.
 
 ## Melee
 
