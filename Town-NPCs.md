@@ -1,12 +1,3 @@
-# Fisherman
-
-The Fisherman will arrive once the Angler has been rescued and there are at least 5 Town NPCs.
-He sells bait, fish, fishing rods, and more.
-
-He is almost exactly the same as my 1.4 mod for him. (Bar the 1.4 items and a few quotes)
-Check out the Terraria Mods wiki page for more about him:
-https://terrariamods.fandom.com/wiki/User:Rijam/FishermanNPC
-
 # Harpy
 
 The Harpy will spawn unconscious in sky/space. Right click her to rescue her.
