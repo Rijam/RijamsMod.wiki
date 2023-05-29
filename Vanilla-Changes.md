@@ -59,7 +59,7 @@ _Items in Italics denote a modded item_
 * **Poltergeist** | Goodie Bag | 1 in 5 chance (20% chance) | 1-3
 * **Mourning Wood** | Goodie Bag | 1 in 2 chance (50% chance) | 1-3
 * **Pumpking** | Goodie Bag | 1 in 1 chance (100% chance) | 1-5
-* **Ice Queen ** | _Festive Whip_ | 1 in 4 chance (25% chance)
+* **Ice Queen** | _Festive Whip_ | 1 in 4 chance (25% chance)
 * **Headless Horseman** | _Horseman's Jousting Lance | 1 in 10 chance (10% chance)
 * **Blood Crawler** | _Crawler Chelicera_ | 1-2
 * **Eye of Cthulhu** | _Bloody Arrow_ | 20-50 | Crimson world and not expert mode.
