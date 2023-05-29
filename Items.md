@@ -1,5 +1,9 @@
+***
+This page is up to date with [v1.2.0.0](https://github.com/Rijam/RijamsMod/releases)
+***
+
 # Weapons
-There are currently 27 new weapons. 5 Melee, 8 Ranged, 7 Magic, 7 Summoner.
+There are currently 65 new weapons. 12 Melee, 9 Ranged, 23 Magic, 21 Summoner.
 
 ## Melee
 
@@ -12,10 +16,25 @@ There are currently 27 new weapons. 5 Melee, 8 Ranged, 7 Magic, 7 Summoner.
 
 * Timon's Axe
 * Hammer of Retribution
+* Quietus
 
 ### Yoyos
 
 * Solyo
+
+### Jousting Lances
+
+* Wooden Jousting Lance
+* Lonkhe Jousting Lance
+* Bone Head Jousting Lance
+* Horseman's Jousting Lance
+* Solar Jousting Lance
+
+### Other Melee Weapons
+
+* Granitization
+* Test Club [Unobtainable]
+* Infinity Gavel [Unobtainable]
 
 ## Ranged
 
@@ -28,6 +47,7 @@ There are currently 27 new weapons. 5 Melee, 8 Ranged, 7 Magic, 7 Summoner.
 * Interstellar Pistol
 * Thompson
 * Interstellar SMG
+* Interstellar Sniper
 * Interstellar Carbine
 
 ### Dart weapons
@@ -42,18 +62,39 @@ There are currently 27 new weapons. 5 Melee, 8 Ranged, 7 Magic, 7 Summoner.
 ## Magic
 
 ### Tomes
+
 * Plumage
 * Sulfuric Incursion
 * Plumage Storm
 * The Shredder
 
 ### Magic Guns
+
 * Plasma Rifle
 
 ### Wands/Staves
+
 * Hot Stick
 * Cresceptre
 * Flower of Hailfire
+
+### Lanterns
+
+* Shining Lantern
+* Frostburn Lantern
+* Ultrabright Lantern
+* Peace Lantern
+* Water Lantern
+* Shadow Lantern
+* Sulfuric Lantern
+* Vile Lantern
+* Vicious Lantern
+* Rainbow Lantern
+* Spectre Lantern
+* Jack-o'-Lantern
+* Avolite Lantern
+* Nebula Lantern
+* Aether Lantern
 
 ## Summon
 
@@ -70,6 +111,29 @@ There are currently 27 new weapons. 5 Melee, 8 Ranged, 7 Magic, 7 Summoner.
 * Spike Trap Staff
 * Super Spike Trap Staff
 
+### Whips
+
+* Belt
+* Vile Whip
+* Vicious Whip
+* Sulfuric Whip
+* Forbidden Whip
+* Festive Whip
+* Supernova Whip
+
+### Defense Support
+
+* Harpy Idol Cudgel
+* Cobalt Protector Cudgel
+* Crystal Cluster Cudgel
+* Fallen Paladin Cudgel
+* Stardust Protector Cudgel
+
+### Healing Support
+
+* Sanity Flower Cudgel
+* Radiant Lantern Cudgel
+
 # Ammo
 
 * Basic Dart
@@ -77,7 +141,9 @@ There are currently 27 new weapons. 5 Melee, 8 Ranged, 7 Magic, 7 Summoner.
 * Sulfur Arrow
 * Sulfur Bullet
 * Sulfur Dart
+* Evil Arrows
 * Endless Dart Case
+* Sulfur Rocket
 * Chlorophyte Dart
 * Endless Rocket Box
 * Spectre Dart
@@ -86,26 +152,34 @@ There are currently 27 new weapons. 5 Melee, 8 Ranged, 7 Magic, 7 Summoner.
 
 # Accessories
 
-There are currently 28 new accessories.
+There are currently 42 new accessories.
 
 ## Movement
 
 * Different Bundle of Balloons
+* Different Bundle of Horseshoe Balloons
 * Too Many Balloons
 * Too Many Horseshoe Balloons
+* Hailfire Boots
 * Guide to Proper Flight Techniques
+* Terra Step Stool
 * Red Harpy Wings
 
 ## Offense
 
+* Ammo Pouch
 * Obsidian Pygmy Necklace
+* Control Glove
 * Legion Scarf
+* Summoner's Glove
 * Hailfire Pygmy Necklace
 * Naughty List
 * Naughty Scarab
 * Hailfire Pygmy Scarf
 * Destroyer Cuffs
+* Rocket Booster
 * Yoyo Backpack
+* Reinforced Summoner's Glove
 * Daybreak Stone
 * Daybreak Gauntlet
 * Gamut Apparatus
@@ -117,35 +191,47 @@ There are currently 28 new accessories.
 * Frosty Rose
 * Obsidian Frost Skull Rose
 * Gelid Skull Rose
+* Rose of Fire and Ice
 * Stellar Shield
 * Citadel
 
 ## Miscellaneous
 
 * Small Glow Ring
+* Life Sapper Ring
+* Mana Sapper Ring
 * Large Glow Ring
 * Burglar's Ring
-* Summoner's Glove
+* Warrior Ring
 * Breathing Pack
+* Fire Breathing Pack
+* Charm of Life
+* Master Builder Pack
 
 # Armor
 
 * Pumpkin Hat
+* Skyware armor (set)
 * Dilapidated Crimson armor (set)
 * Infernic armor (set)
+* Godsent King armor (set)
+* Godsent Queen armor (set)
 * Shroomite Visor
+* Festive armor (set)
+* Red Skyware armor (set)
 * Mecha armor (set) [Unobtainable]
 
 # Vanity items
 
 * Carrot Nose (vanity accessory)
-* Fisherman's Shirt
-* Fisherman's Pants
 * Harpy's Shirt
 * Harpy's Shorts
 * Interstellar Helmet
 * Interstellar Chestplate
 * Interstellar Leggings
+* Peacekeeper Hat
+* Peacekeeper Shirt
+* Peacekeeper Trousers
 * Hell Trader's Hood
 * Hell Trader's Robes
 * Hell Trader's Trousers
@@ -153,25 +239,34 @@ There are currently 28 new accessories.
 
 # Fishing
 
-See https://terrariamods.fandom.com/wiki/User:Rijam/FishermanNPC#Modded_Items for more information
-
-* Plastic Worm Lure
-* Mealworm
-* Red Worm
-* Bait Box
+* Wild Bait
+* Hornet Tail
 
 # Consumables
 
+* Roasted Mushroom
+* Cave Carrot
+* Fresh Blueberry
+* Hardy Stew
 * Strange Roll
+* Flask of Oil
+* Snugget Pet License
 * Flask of Sulfuric Acid
+* Fury Potion
+* Support Potion
+* Soaring Potion
+* Ferocious Potion
 * Rye Jam
+* Reef Cola
 
 # Placeable
 
-* Recycling Machine
 * Information Anchor
 * Music Box (Outer Storage Warehouse)
+* Angry Guster Banner
 * Dark Soldier Banner
+* Strip Light
+* Sunplate Pillar Block
 * Dungeon Bat Banner
 * Skeleton Gunner Banner
 * Skeleton Crossbower Banner
@@ -179,6 +274,10 @@ See https://terrariamods.fandom.com/wiki/User:Rijam/FishermanNPC#Modded_Items fo
 * Sir Slush Banner
 * Sulfur Torch
 * Living Sulfur Block
+* Sulfur Campfire
+* Life Fruit Sanctuary
+* Firmament Harpy Banner
+* Avolite Candle
 
 # Information items
 These items are not accessories
@@ -194,8 +293,10 @@ These items are not accessories
 
 # Materials
 
+* Crawler Chelicera
 * Infernic Fabric
 * Sulfur
+* Festive Plating
 * Giant Red Harpy Feather
 * Sun Essence
 
@@ -209,7 +310,9 @@ These items are not accessories
 
 * Interesting Sphere
 * Fluffalo Egg
+* Stardust Dragon Crest
 * Lumoth Bulb
+* Star Caller Staff
 * LED Lumoth Bulb
 
 # Quest items
@@ -220,6 +323,11 @@ These items are not accessories
 * Magic Oxygenizer
 * Bread and Jelly
 * Prime Thruster
+
+# Tools
+
+* Matter Manipulator
+* Pianist's Glove (High/Middle/Low)
 
 # Other
 
@@ -237,5 +345,8 @@ These items are not accessories
 * Debug - Interstellar Traveler Arrived Flag
 * Debug - Hell Trader Arrivable Flag
 * Debug - Saved Harpy Flag
+* Debug - Bought Snugget Pet Flag
 * Debug - Method Tester
 * Debug - Angler Quest Changer
+* Debug - Shimmerer
+* Debug - Particle Orchestra
