@@ -18,7 +18,7 @@ _Items in Italics denote a modded item_
 * **Leather** | 5 Vertebra @ Workbench
 * **Rainbow String** | 1 White String, 1 Living Rainbow Dye @ by hand
 * **Rainbow String** | 1 White String, 1 Rainbow Hair Dye @ by hand
-* **Sunplate Block** | 1 _Sunplate Pillar Block @ by hand
+* **Sunplate Block** | 1 _Sunplate Pillar Block_ @ by hand
 * **Wand of Sparking** | 1 _Hot Stick_, 2 Torch, 1 Fallen Star @ Anvil
 * **Blue Berries** | 3 _Fresh Blueberry_ @ by hand
 * **Flesh Block** | _Caught Harpy_ OR _Caught Hell Trader_ OR _Caught Interstellar Traveler_ @ Meat Grinder
