@@ -1,3 +1,7 @@
+***
+This page is up to date with [v1.2.0.0](https://github.com/Rijam/RijamsMod/releases)
+***
+
 # Crafting
 Rijam's Mod adds the following crafting recipes for vanilla items:
 
@@ -11,9 +15,13 @@ _Items in Italics denote a modded item_
 * **Flesh Knuckles** | 1 Putrid Scent, 5 Vicious Powder @ Demon Altar
 * **Band of Starpower** | 1 Panic Necklace, 5 Vile Powder @ Demon Altar
 * **Panic Necklace** | 1 Band of Starpower, 5 Vicious Powder @ Demon Altar
-* **Thorns Potion** | 1 Bottled Water, 1 Deathweed, 1 Cactus, 1 _Crawler Chelicera_, 1 Stinger @ Placed Bottle
+* **Leather** | 5 Vertebra @ Workbench
 * **Rainbow String** | 1 White String, 1 Living Rainbow Dye @ by hand
 * **Rainbow String** | 1 White String, 1 Rainbow Hair Dye @ by hand
+* **Sunplate Block** | 1 _Sunplate Pillar Block @ by hand
+* **Wand of Sparking** | 1 _Hot Stick_, 2 Torch, 1 Fallen Star @ Anvil
+* **Blue Berries** | 3 _Fresh Blueberry_ @ by hand
+* **Flesh Block** | _Caught Harpy_ OR _Caught Hell Trader_ OR _Caught Interstellar Traveler_ @ Meat Grinder
 
 # Enemy Drops
 The following vanilla enemies drop:
@@ -38,9 +46,10 @@ _Items in Italics denote a modded item_
 * **Mister Stabby** | _Stabby Shiv_ | 1 in 15 chance (6.67% chance)
 * **Mister Stabby** | Present | 1 in 150 chance (0.67% chance)
 
-* **Goblin Summoner** | _Shadowflame Staff_ | 1 in 3 chance (33.33% chance)
+* **Goblin Warlock** | _Shadowflame Staff_ | 1 in 3 chance (33.33% chance)
 * **Armored Viking** | Armor Polish | 1 in 100 chance (1% chance) [Expert Mode: 1 in 50 chance (2% chance)]
 * **Santa NK1** | _Naughty List_ | 1 in 20 chance (5% chance) [Expert Mode: 1 in 10 chance (10% chance)]
+* **Santa NK1** | _Festive Plating_ | 1-5 [Expert Mode: 2-8]
 * **Chaos Elemental** | _Teleportation Core_ | 1 in 20 chance (5% chance)
 * **Enchanted Sword** | _Teleportation Core_ | 1 in 20 chance (5% chance)
 * **Chrimera** | _Dilapidated Crimson Helmet_, _Dilapidated Crimson Scalemail_, _Dilapidated Crimson Greaves_ | 1 in 525 chance (0.19% chance)
@@ -50,6 +59,20 @@ _Items in Italics denote a modded item_
 * **Poltergeist** | Goodie Bag | 1 in 5 chance (20% chance) | 1-3
 * **Mourning Wood** | Goodie Bag | 1 in 2 chance (50% chance) | 1-3
 * **Pumpking** | Goodie Bag | 1 in 1 chance (100% chance) | 1-5
+* **Ice Queen ** | _Festive Whip_ | 1 in 4 chance (25% chance)
+* **Headless Horseman** | _Horseman's Jousting Lance | 1 in 10 chance (10% chance)
+* **Blood Crawler** | _Crawler Chelicera_ | 1-2
+* **Eye of Cthulhu** | _Bloody Arrow_ | 20-50 | Crimson world and not expert mode.
+* All **Desert Ghoul**s | Ancient Cloth | 1 in 10 chance (10% chance) | 1-3
+* **Giant Tortoise** and **Ice Tortoise** | Turtle Shell | 1 in 34 chance [Expert: 1 in 17]
+* **Hoplite** | _Lonkhe Jousting Lance_ | 1 in 20 chance
+* **Granite Golem** | Granitization | 1 in 20 chance
+* **Angry Bones** | _Bone Head Jousting Lance_ | 1 in 30 chance
+* **Paladin** | _Fallen Paladin Cudgel | 1 in 10 chance
+* **Queen Slime** | _Crystal Cluster Cudgel_ | 1 in 4 chance | Not expert mode.
+* **Deerclops** | _Star Caller Staff_ | 1 in 4 chance | Not expert mode.
+* **Deerclops** | _Sanity Flower Cudgel_ | 1 in 4 chance | Not expert mode.
+* **Empress of Light** | _Radiant Lantern Cudgel_ | 1 in 4 chance | Not expert mode.
 
 # Town NPCs
 The following vanilla Town NPCs also sell:
@@ -58,8 +81,7 @@ Town NPC, Item, Price, Availability, Extra info
 
 _Items in Italics denote a modded item_
 
-* **Merchant** | **Sharpening Station** | 10g | Hardmode
-* **Arms Dealer** | **Ammo Box** | 15g | Hardmode
+* **Arms Dealer** | **_Bloody Arrow** | 40g | After Eater of Worlds or Brain of Cthulhu have been defeated and at night, or in Hardmode
 * **Witch Doctor** | **Worm Tooth** | 1s | Crimson worlds or in Hardmode
 * **Witch Doctor** | **_Crawler Chelicera_** | 1s 25c | Corruption worlds or in Hardmode
 * **Witch Doctor** | **Pygmy Necklace** | 20g | At night (Before Plantera has been defeated) | Just like the change made in 1.4.1
@@ -78,19 +100,43 @@ _Items in Italics denote a modded item_
 * **Dye Trader** | **Black Ink** | ? | While at the Ocean
 * **Dye Trader** | **Beam Dye** | ? | If the _Interstellar Traveler_ is present
 * **Demolitionist** | **Bomb Fish** | 10s | After the Angler has been rescued
+* **Demolitionist** | **Scarab Bomb** | 15s | After Eye of Cthulhu has been defeated
+* **Demolitionist** | **Dry Bomb** | 25s | After the _Hell Trader_ has moved in and is present
 * **Demolitionist** | **Beenade** | 2s | After the Queen Been has been defeated
 * **Demolitionist** | **Molotov Cocktail** | 5s | After the Skeletron has been defeated
 * **Demolitionist** | **Explosives** | 5s | After the Mechanic has been rescued
 * **Demolitionist** | **Detonator** | 1g | Always
 * **Dryad** | **Jungle Grass Seeds** | 15s | While in the Jungle biome
-* **Wizard** | **Book** | 15s | Always | Just like the change made in 1.4
 * **Truffle** | **Mushroom Grass Seeds** | 15s | Always
+* **Pirate** | **Snowball Launcher** | ? | In the Snow biome
 * **Skeleton Merchant** | **Hook** | 50s | After the Goblin Army has been defeated
 * **Skeleton Merchant** | **Bone** | 2s 50c | After Skeletron has been defeated
 * **Skeleton Merchant** | **Bone Wand** | 1g 25s | After Skeletron has been defeated
 * **Skeleton Merchant** | **Bone Sword** | 4g 50s | Always
 * **Skeleton Merchant** | **Bone Pickaxe** | 7g 50s | Always
+* **Skeleton Merchant** | **_Cave Carrot_** | ? | Below the surface, after defeating any tier of Old One's Army, and even moon phases
+* **Goblin Tinkerer** | **_Strip Light_** | ? | When the _Interstellar Traveler_ is present
+* **Zoologist** | **_Stardust Dragon Crest_** | ? | After defeating the Stardust Pillar
+* **Zoologist** | **_Snugget Pet License_** | ? | After 60% Bestiary completion and Interstellar Traveler is present
 * **Traveling Merchant** | **_Strange Roll_** | 1g | After Eye of Cthulhu has been defeated and 1 in 5 chance (20% chance)
 
-# Miscellaneous
-* Coal now stacks to 99.
+# Items
+
+* Coal now stacks to 9999.
+* Pharaoh's set turn into an armor set (configurable).
+* Ancient set turn into an armor set (configurable).
+* Pink Prickly Pear is edible. Gives Satiated.
+* Shadow Jousting Lance inflicts Shadowflame.
+* Stardust Armor set bonus buffed: +15% Whip speed (configurable).
+* Bee Greaves buffed: +1 Sentry capacity (configurable).
+* Whips will display their multihit penalty (configurable).
+
+## Grab Bags
+
+* Treasure Bag (Eye of Cthulhu): Drops _Bloody Arrow_, 20-50
+* Wood Crate & Pearlwood Crate: Drops _Belt_, 1 in 10 chance
+* Golden Lockbox: Drops _Cobalt Protector Cudgel_, 1 in 7 chance
+* Treasure Bag (Queen Slime): Drops _Crystal Cluster Cudgel_, 1 in 4 chance
+* Treasure Bag (Deerclops): Drops _Star Caller Staff_, 1 in 4 chance
+* Treasure Bag (Deerclops): Drops _Sanity Flower Cudgel_, 1 in 4 chance
+* Treasure Bag (Empress of Light): Drops _Radiant Lantern Staff_, 1 in 4 chance
