@@ -1,3 +1,7 @@
+***
+This page is up to date with [v1.2.0.0](https://github.com/Rijam/RijamsMod/releases)
+***
+
 # Harpy
 
 The Harpy will spawn unconscious in sky/space. Right click her to rescue her.
