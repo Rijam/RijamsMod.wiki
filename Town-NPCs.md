@@ -1,5 +1,5 @@
 ***
-This page is up to date with [v1.2.0.0](https://github.com/Rijam/RijamsMod/releases)
+This page is up to date with [v1.2.0.1](https://github.com/Rijam/RijamsMod/releases)
 ***
 
 # Harpy
@@ -12,39 +12,41 @@ Item, Price, Availability, Extra info
 
 _Items in Italics denote a modded item_
 
-* **Feather** | 50c | Always
-* **_Desert Feather_** | 1s | Always | _Calamity Mod_
-* **_Effulgent Feather_** | 5g | After The Dragonfolly has been defeated | _Calamity Mod_
-* **_White Feather_** | 50c | Always | _Shadows of Abaddon_
-* **_Vulture Feather_** | 50s | Always | _Ancients Awakened_
-* **_Seraph Feather_** | 1g | After Plantera has been defeated | _Ancients Awakened_
-* **_Harpy Talon_** | 20s | After Eye of Cthulhu has been defeated | _Orchid Mod_
-* **_Talon_** | 1s | Always | _Thorium Mod_
-* **Sky Mill** | 1g 75 s | Always
-* **Lucky Horseshoe** | 2g 70s | Always
-* **Celestial Magnet** | 15g | Always
-* **Starfury** | 5g | Always
-* **Shiny Red Balloon** | 2g 70s | Always
-* **Fledgling Wings** | 16g | Always
-* **Sunplate Block** | 20c | Always
-* **_Sunplate Pillar Block_** | 20c | Always
-* **Cloud** | 90c | Always
-* **Rain Cloud** | 90c | Always
-* **Snow Cloud** | 90c | Always
-* **Giant Harpy Feather** | 12g 50s | Always
-* **Ice Feather** | 12g 50s | Hardmode
-* **_Fortress Harpy Feather_** | 12g 50s | Hardmode | _Qwerty's Bosses and Items_
-* **Fire Feather** | 12g 50s | After any Mechanical Boss has been defeated
-* **Bone Feather** | 12g 50s | After Plantera has been defeated
-* **_Giant Red Harpy Feather_** | 12g 50s | After Golem has been defeated
-* **Soul of Flight** | 1g 50s | After all Mechanical Bosses have been defeated
-* **Harpy Wings** | 40g | After Plantera has been defeated
-* **_Guide to Proper Flight Techniques_** | 10g | After all Mechanical Bosses have been defeated
-* **_Sun Essence_** | 75s | After Golem has been defeated
-* **Birdie Rattle** | 1p | Where there are 20 or more Town NPCs present
-* **_Harpy's Shirt_** | 5g | Always
-* **_Harpy's Pants_** | 5g | Always
-* **_Harpy Poster_** | 1g | Always | _Split Mod_
+| Item | Price | Availability | Extra info
+| :--  | :--   | :--          | :--
+| **Feather** | 50c | Always
+| **_Desert Feather_** | 1s | Always | _Calamity Mod_
+| **_Effulgent Feather_** | 5g | After The Dragonfolly has been defeated | _Calamity Mod_
+| **_White Feather_** | 50c | Always | _Shadows of Abaddon_
+| **_Vulture Feather_** | 50s | Always | _Ancients Awakened_
+| **_Seraph Feather_** | 1g | After Plantera has been defeated | _Ancients Awakened_
+| **_Harpy Talon_** | 20s | After Eye of Cthulhu has been defeated | _Orchid Mod_
+| **_Talon_** | 1s | Always | _Thorium Mod_
+| **Sky Mill** | 1g 75 s | Always
+| **Lucky Horseshoe** | 2g 70s | Always
+| **Celestial Magnet** | 15g | Always
+| **Starfury** | 5g | Always
+| **Shiny Red Balloon** | 2g 70s | Always
+| **Fledgling Wings** | 16g | Always
+| **Sunplate Block** | 20c | Always
+| **_Sunplate Pillar Block_** | 20c | Always
+| **Cloud** | 90c | Always
+| **Rain Cloud** | 90c | Always
+| **Snow Cloud** | 90c | Always
+| **Giant Harpy Feather** | 12g 50s | Always
+| **Ice Feather** | 12g 50s | Hardmode
+| **_Fortress Harpy Feather_** | 12g 50s | Hardmode | _Qwerty's Bosses and Items_
+| **Fire Feather** | 12g 50s | After any Mechanical Boss has been defeated
+| **Bone Feather** | 12g 50s | After Plantera has been defeated
+| **_Giant Red Harpy Feather_** | 12g 50s | After Golem has been defeated
+| **Soul of Flight** | 1g 50s | After all Mechanical Bosses have been defeated
+| **Harpy Wings** | 40g | After Plantera has been defeated
+| **_Guide to Proper Flight Techniques_** | 10g | After all Mechanical Bosses have been defeated
+| **_Sun Essence_** | 75s | After Golem has been defeated
+| **Birdie Rattle** | 1p | Where there are 20 or more Town NPCs present
+| **_Harpy's Shirt_** | 5g | Always
+| **_Harpy's Pants_** | 5g | Always
+| **_Harpy Poster_** | 1g | Always | _Split Mod_
 
 # Interstellar Traveler
 
@@ -58,48 +60,50 @@ Item, Price, Availability, Extra info
 
 _Items in Italics denote a modded item_
 
-* **_Interstellar Pistol_** | 10g | After Skeletron has been defeated and the Arms Dealer is present
-* **_Plasma Rifle_** | 40g | After Plantera has been defeated
-* **_Interstellar SMG_** | 35g | After Plantera has been defeated
-* **_AGM Missile Launcher_** | 30g | After Golem has been defeated and the Cyborg is present
-* **_Interstellar Sniper_** | 75g | After Lunatic Cultist has been defeated
-* **_Interstellar Carbine_** | 75g | After Moon Lord has been defeated
-* **_Control Glove_** | 20g | After Deerclops has been defeated or in Hardmode
-* **Gold Watch** | 1g | Always
-* **Platinum Watch** | 1g | Always
-* **Depth Meter** | 1g 25s | Always
-* **Compass** | 1g 25s | Always
-* **Radar** | 5g | Always
-* **Metal Detector** | 5g | Always
-* **Tally Counter** | 5g| After Skeletron has been defeated
-* **Lifeform Analyzer** | 5g 50s | If there are 5 or more Town NPCs present
-* **DPS Meter** | 5g 50s | If there are 5 or more Town NPCs present
-* **Stopwatch** | 5g 50s | If there are 5 or more Town NPCs present
-* **Fisherman's Pocket Guide** | 5g | After completing 1 Angler Quest and the Angler is present
-* **Sextant** | 5g | After completing 1 Angler Quest and the Angler is present
-* **Weather Radio** | 5g | After completing 1 Angler Quest and the Angler is present
-* **_Life Display_** | 10s | After the _Blank Display_ quest has been completed
-* **_Mana Display_** | 10s | After the _Blank Display_ quest has been completed
-* **_Defense Display_** | 10s | After the _Blank Display_ quest has been completed
-* **_Movement Display_** | 10s | After the _Blank Display_ quest has been completed
-* **_Damage Display_** | 10s | After the _Blank Display_ quest has been completed
-* **_Critical Hit Display_** | 10s | After the _Blank Display_ quest has been completed
-* **_Summons Display_** | 10s | After the _Blank Display_ quest has been completed
-* **_Information Anchor_** | 50s | If the player has a _Information Interface_ in their inventory
-* **Rod of Discord** | 50g | After the _Teleportation Core_ quest has been completed
-* **_Rye Jam_** | 20g | After the _Bread and Jelly_ quest has been completed
-* **_Breathing Pack_** | 10g | After the _Magic Oxygenizer_ quest has been completed
-* **_Rocket Booster_** | 20g | After the _Prime Thruster_ quest has been completed
-* **_Matter Manipulator_** | 20g | After the quest has been completed and Moon Lord has been defeated
-* **_Interesting Sphere_** | 5g | Always
-* **_Fluffalo Egg_** | 5g | Hardmode
-* **_Interstellar Helmet_** | 5g | At night during a first quarter or waxing gibbous
-* **_Interstellar Chestplate_** | 5g | Always
-* **_Interstellar Leggings_** | 5g | Always
-* **_Peacekeeper Hat_** | 5g | When Shimmered
-* **_Peacekeeper Shirt_** | 5g | When Shimmered
-* **_Peacekeeper Trousers_** | 5g | When Shimmered
-* **_Music Box (Outer Storage Warehouse)_** | 5g | Always
+| Item | Price | Availability | Extra info
+| :--  | :--   | :--          | :--
+| **_Interstellar Pistol_** | 10g | After Skeletron has been defeated and the Arms Dealer is present
+| **_Plasma Rifle_** | 40g | After Plantera has been defeated
+| **_Interstellar SMG_** | 35g | After Plantera has been defeated
+| **_AGM Missile Launcher_** | 30g | After Golem has been defeated and the Cyborg is present
+| **_Interstellar Sniper_** | 75g | After Lunatic Cultist has been defeated
+| **_Interstellar Carbine_** | 75g | After Moon Lord has been defeated
+| **_Control Glove_** | 20g | After Deerclops has been defeated or in Hardmode
+| **Gold Watch** | 1g | Always
+| **Platinum Watch** | 1g | Always
+| **Depth Meter** | 1g 25s | Always
+| **Compass** | 1g 25s | Always
+| **Radar** | 5g | Always
+| **Metal Detector** | 5g | Always
+| **Tally Counter** | 5g| After Skeletron has been defeated
+| **Lifeform Analyzer** | 5g 50s | If there are 5 or more Town NPCs present
+| **DPS Meter** | 5g 50s | If there are 5 or more Town NPCs present
+| **Stopwatch** | 5g 50s | If there are 5 or more Town NPCs present
+| **Fisherman's Pocket Guide** | 5g | After completing 1 Angler Quest and the Angler is present
+| **Sextant** | 5g | After completing 1 Angler Quest and the Angler is present
+| **Weather Radio** | 5g | After completing 1 Angler Quest and the Angler is present
+| **_Life Display_** | 10s | After the _Blank Display_ quest has been completed
+| **_Mana Display_** | 10s | After the _Blank Display_ quest has been completed
+| **_Defense Display_** | 10s | After the _Blank Display_ quest has been completed
+| **_Movement Display_** | 10s | After the _Blank Display_ quest has been completed
+| **_Damage Display_** | 10s | After the _Blank Display_ quest has been completed
+| **_Critical Hit Display_** | 10s | After the _Blank Display_ quest has been completed
+| **_Summons Display_** | 10s | After the _Blank Display_ quest has been completed
+| **_Information Anchor_** | 50s | If the player has a _Information Interface_ in their inventory
+| **Rod of Discord** | 50g | After the _Teleportation Core_ quest has been completed
+| **_Rye Jam_** | 20g | After the _Bread and Jelly_ quest has been completed
+| **_Breathing Pack_** | 10g | After the _Magic Oxygenizer_ quest has been completed
+| **_Rocket Booster_** | 20g | After the _Prime Thruster_ quest has been completed
+| **_Matter Manipulator_** | 20g | After the quest has been completed and Moon Lord has been defeated
+| **_Interesting Sphere_** | 5g | Always
+| **_Fluffalo Egg_** | 5g | Hardmode
+| **_Interstellar Helmet_** | 5g | At night during a first quarter or waxing gibbous
+| **_Interstellar Chestplate_** | 5g | Always
+| **_Interstellar Leggings_** | 5g | Always
+| **_Peacekeeper Hat_** | 5g | When Shimmered
+| **_Peacekeeper Shirt_** | 5g | When Shimmered
+| **_Peacekeeper Trousers_** | 5g | When Shimmered
+| **_Music Box (Outer Storage Warehouse)_** | 5g | Always
 
 ## Quests
 The Interstellar Traveler has a quest option. The player must find or craft a special item and give it to the Interstellar Traveler.
@@ -109,12 +113,14 @@ Quest Item, How to get, Effect, Extra info
 
 _Items in Italics denote a modded item_
 
-* **_Odd Device_** | Crafted from 5 Iron/Lead Bars, 2 Shadow Scales/Tissue Samples, and 1 Glass | Player receives 2g
-* **_Blank Display_** | Crafted 5 Silver/Tungsten Bars, 1 Lens, and 2 Glass | The Interstellar Traveler will sell _Information Displays_
-* **_Bread and Jelly_** | Dropped from _Dark Soldiers_ (0.1% chance) | The Interstellar Traveler will sell _Rye Jam_ | This quest is not required for all quests to be considered completed.
-* **_Teleportation Core_** | Dropped from Chaos Elementals, Enchanted Swords, and _Spectral Elementals_ from _Consolaria_ (5% chance) | The Interstellar Traveler will sell the Rod of Discord
-* **_Magic Oxygenizer_** | Crafted from 3 Hallowed Bars, 1 Cloud in a Bottle, and 1 Pixie Dust | The Interstellar Traveler will sell the _Breathing Pack_
-* **_Prime Thruster_** | Crafted from 10 Rocket I, 5 Chlorophyte Bars, and 1 Soul of Fright | The Interstellar Traveler will sell the _Rocket Booster_
+| Quest Item | How to get | Effect | Extra info
+| :--        | :--        | :--    | :--
+| **_Odd Device_** | Crafted from 5 Iron/Lead Bars, 2 Shadow Scales/Tissue Samples, and 1 Glass | Player receives 2g
+| **_Blank Display_** | Crafted 5 Silver/Tungsten Bars, 1 Lens, and 2 Glass | The Interstellar Traveler will sell _Information Displays_
+| **_Bread and Jelly_** | Dropped from _Dark Soldiers_ (0.1% chance) | The Interstellar Traveler will sell _Rye Jam_ | This quest is not required for all quests to be considered completed.
+| **_Teleportation Core_** | Dropped from Chaos Elementals, Enchanted Swords, and _Spectral Elementals_ from _Consolaria_ (5% chance) | The Interstellar Traveler will sell the Rod of Discord
+| **_Magic Oxygenizer_** | Crafted from 3 Hallowed Bars, 1 Cloud in a Bottle, and 1 Pixie Dust | The Interstellar Traveler will sell the _Breathing Pack_
+| **_Prime Thruster_** | Crafted from 10 Rocket I, 5 Chlorophyte Bars, and 1 Soul of Fright | The Interstellar Traveler will sell the _Rocket Booster_
 
 # Hell Trader
 
@@ -126,36 +132,38 @@ Item, Price, Availability, Extra info
 
 _Items in Italics denote a modded item_
 
-* **Obsidian Rose** | 5g | Always
-* **Magma Stone** | 10g | Always
-* **Demon Scythe** | 25g | After the Eye of Cthulhu has been defeated
-* **Shadow Key** | 7g 50s | After Skeletron has been defeated
-* **Cascade** | 9g | After Skeletron has been defeated
-* **_Timon's Axe_** | 10g | After Skeletron has been defeated
-* **Hel-Fire** | 20g | Hardmode
-* **Pwnhammer** | 3g 90s | Hardmode
-* **Lava Charm** | 30g | Hardmode
-* **Unholy Trident** | 50g | After any Mechanical Boss has been defeated
-* **_Hammer of Retribution_** | 20g | After any Mechanical Boss has been defeated
-* **_Quietus_** | 50g | After Golem has been defeated
-* **Ash Block** | 70g | Always
-* **Obsidian Brick** | 1s | Always
-* **Hellstone** | 1s 50c | Hardmode
-* **Hellstone Brick** | 2s | Hardmode
-* **Living Fire Block** | 50c | Hardmode
-* **Demon Torch** | 10c | Always
-* **Fire Blossom** | 1g | Always
-* **Hellforge** | 7g 50s | After Eater of World or Brain of Cthulhu have been defeated
-* **Obsidian Lockbox** | 5g | Once the Hell Trader has moved in and the _Fisherman_ from Fisherman NPC is present
-* **_Life Sapper Ring_** | 5g | Always
-* **_Mana Sapper Ring_** | 5g | Always
-* **_Infernic Fabric_** | 50s | After the Eye of Cthulhu has been defeated
-* **_Sulfur_** | 75s | Hardmode
-* **Plumber's Hat** | 40g | Once the Hell Trader has moved in
-* **Bone Serpent Kite** | 5g | Once the Hell Trader has moved in and during a Windy Day
-* **Demonic Hellcart** | 5g | Once the Hell Trader has moved in, Skeletron has been defeated, and during Moon Phase 1, 4, 7
-* **Ornate Shadow Key** | 5g | Once the Hell Trader has moved in, Skeletron has been defeated, and during Moon Phase 2, 5, 8
-* **Slice of Hell Cake** | 5g | Once the Hell Trader has moved in, Skeletron has been defeated, and during Moon Phase 3, 6
-* **_Hell Trader's Hood_** | 5g | Once the Hell Trader has moved in
-* **_Hell Trader's Robes_** | 5g | Once the Hell Trader has moved in
-* **_Hell Trader's Trousers_** | 5g | Once the Hell Trader has moved in
+| Item | Price | Availability | Extra info
+| :--  | :--   | :--          | :--
+| **Obsidian Rose** | 5g | Always
+| **Magma Stone** | 10g | Always
+| **Demon Scythe** | 25g | After the Eye of Cthulhu has been defeated
+| **Shadow Key** | 7g 50s | After Skeletron has been defeated
+| **Cascade** | 9g | After Skeletron has been defeated
+| **_Timon's Axe_** | 10g | After Skeletron has been defeated
+| **Hel-Fire** | 20g | Hardmode
+| **Pwnhammer** | 3g 90s | Hardmode
+| **Lava Charm** | 30g | Hardmode
+| **Unholy Trident** | 50g | After any Mechanical Boss has been defeated
+| **_Hammer of Retribution_** | 20g | After any Mechanical Boss has been defeated
+| **_Quietus_** | 50g | After Golem has been defeated
+| **Ash Block** | 70g | Always
+| **Obsidian Brick** | 1s | Always
+| **Hellstone** | 1s 50c | Hardmode
+| **Hellstone Brick** | 2s | Hardmode
+| **Living Fire Block** | 50c | Hardmode
+| **Demon Torch** | 10c | Always
+| **Fire Blossom** | 1g | Always
+| **Hellforge** | 7g 50s | After Eater of World or Brain of Cthulhu have been defeated
+| **Obsidian Lockbox** | 5g | Once the Hell Trader has moved in and the _Fisherman_ from Fisherman NPC is present
+| **_Life Sapper Ring_** | 5g | Always
+| **_Mana Sapper Ring_** | 5g | Always
+| **_Infernic Fabric_** | 50s | After the Eye of Cthulhu has been defeated
+| **_Sulfur_** | 75s | Hardmode
+| **Plumber's Hat** | 40g | Once the Hell Trader has moved in
+| **Bone Serpent Kite** | 5g | Once the Hell Trader has moved in and during a Windy Day
+| **Demonic Hellcart** | 5g | Once the Hell Trader has moved in, Skeletron has been defeated, and during Moon Phase 1, 4, 7
+| **Ornate Shadow Key** | 5g | Once the Hell Trader has moved in, Skeletron has been defeated, and during Moon Phase 2, 5, 8
+| **Slice of Hell Cake** | 5g | Once the Hell Trader has moved in, Skeletron has been defeated, and during Moon Phase 3, 6
+| **_Hell Trader's Hood_** | 5g | Once the Hell Trader has moved in
+| **_Hell Trader's Robes_** | 5g | Once the Hell Trader has moved in
+| **_Hell Trader's Trousers_** | 5g | Once the Hell Trader has moved in
