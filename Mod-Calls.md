@@ -1,5 +1,5 @@
 ***
-This page is up to date with [v1.2.0.1](https://github.com/Rijam/RijamsMod/releases)
+This page is up to date with [v1.2.0.2](https://github.com/Rijam/RijamsMod/releases)
 ***
 
 Rijam's Mod adds a few Mod Calls
@@ -48,6 +48,5 @@ Similar to the vanilla ID.Sets. Set this for cross mod compatibility.
 | `"AddItemToIsJoustingLance"` | `int` type | `bool` | Returns true if the type was added.
 | `"AddItemToIsLanternWeapon"` | `int` type | `bool` | Returns true if the type was added. Used by the lantern weapons to draw behind the player's back arm.
 | `"AddItemToIsWhip"` | `int` type | `bool` | Returns true if the type was added.
-| `"AddItemToRaiseLampFix"` | `int` type | `bool` | Returns true if the type was added. Used to correct the body animation while using `ItemUseStyleID.RaiseLamp` with an IL edit.
 | `"AddTileToPianos"` | `int` type | `bool` | Returns true if the type was added. Used by the _Pianist's Glove_ to determine what a Piano is.
 | `"AddProjectileToRocketBoosterExtraUpdates"` | `int` type | `bool` | Returns true if the type was added. Used by the _Rocket Booster_ to add +1 extraUpdates to the projectile if the projectile has an extraUpdates of 0. After increasing the extraUpdates, the velocity will be halved.
