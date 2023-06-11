@@ -1,5 +1,5 @@
 ***
-This page is up to date with [v1.2.0.1](https://github.com/Rijam/RijamsMod/releases)
+This page is up to date with [v1.2.0.2](https://github.com/Rijam/RijamsMod/releases)
 ***
 
 # Harpy
@@ -167,3 +167,7 @@ _Items in Italics denote a modded item_
 | **_Hell Trader's Hood_** | 5g | Once the Hell Trader has moved in
 | **_Hell Trader's Robes_** | 5g | Once the Hell Trader has moved in
 | **_Hell Trader's Trousers_** | 5g | Once the Hell Trader has moved in
+
+# Snugget
+
+This is a Town Pet and will move in when a _Snugget Pet License_ is used in the world. The _Snugget Pet License_ is sold by the Zoologist at 60% Bestiary completion.
