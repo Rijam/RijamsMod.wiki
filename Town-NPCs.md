@@ -1,5 +1,5 @@
 ***
-This page is up to date with [v1.2.0.2](https://github.com/Rijam/RijamsMod/releases)
+This page is up to date with [v1.2.4.0](https://github.com/Rijam/RijamsMod/releases)
 ***
 
 # Harpy
@@ -14,39 +14,39 @@ _Items in Italics denote a modded item_
 
 | Item | Price | Availability | Extra info
 | :--  | :--   | :--          | :--
-| **Feather** | 50c | Always
-| **_Desert Feather_** | 1s | Always | _Calamity Mod_
+| **Feather** | 1s | Always
 | **_Effulgent Feather_** | 5g | After The Dragonfolly has been defeated | _Calamity Mod_
 | **_White Feather_** | 50c | Always | _Shadows of Abaddon_
 | **_Vulture Feather_** | 50s | Always | _Ancients Awakened_
 | **_Seraph Feather_** | 1g | After Plantera has been defeated | _Ancients Awakened_
 | **_Harpy Talon_** | 20s | After Eye of Cthulhu has been defeated | _Orchid Mod_
-| **_Talon_** | 1s | Always | _Thorium Mod_
-| **Sky Mill** | 1g 75 s | Always
-| **Lucky Horseshoe** | 2g 70s | Always
+| **_Talon_** | 5s | Always | _Thorium Mod_
+| **Sky Mill** | 10g | Always
+| **Lucky Horseshoe** | 5g 40s | Always
 | **Celestial Magnet** | 15g | Always
-| **Starfury** | 5g | Always
-| **Shiny Red Balloon** | 2g 70s | Always
-| **Fledgling Wings** | 16g | Always
+| **Starfury** | 10g | Always
+| **Shiny Red Balloon** | 15s | Always
+| **Fledgling Wings** | 16g | After defeating the Eye of Cthulhu, Eater of Worlds, Brain of Cthulhu, Queen Bee, or Skeletron
 | **Sunplate Block** | 20c | Always
 | **_Sunplate Pillar Block_** | 20c | Always
 | **Cloud** | 90c | Always
 | **Rain Cloud** | 90c | Always
 | **Snow Cloud** | 90c | Always
-| **Giant Harpy Feather** | 12g 50s | Always
-| **Ice Feather** | 12g 50s | Hardmode
+| **Giant Harpy Feather** | 25g | Always
+| **Ice Feather** | 25g | Hardmode
 | **_Fortress Harpy Feather_** | 12g 50s | Hardmode | _Qwerty's Bosses and Items_
-| **Fire Feather** | 12g 50s | After any Mechanical Boss has been defeated
-| **Bone Feather** | 12g 50s | After Plantera has been defeated
-| **_Giant Red Harpy Feather_** | 12g 50s | After Golem has been defeated
-| **Soul of Flight** | 1g 50s | After all Mechanical Bosses have been defeated
+| **Fire Feather** | 25g | After any Mechanical Boss has been defeated
+| **Bone Feather** | 25g | After Plantera has been defeated
+| **_Giant Red Harpy Feather_** | 25s | After Golem has been defeated
+| **Soul of Flight** | 20s | After all Mechanical Bosses have been defeated
 | **Harpy Wings** | 40g | After Plantera has been defeated
 | **_Guide to Proper Flight Techniques_** | 10g | After all Mechanical Bosses have been defeated
-| **_Sun Essence_** | 75s | After Golem has been defeated
+| **_Sun Essence_** | 1g | After Golem has been defeated
 | **Birdie Rattle** | 1p | Where there are 20 or more Town NPCs present
 | **_Harpy's Shirt_** | 5g | Always
 | **_Harpy's Pants_** | 5g | Always
 | **_Harpy Poster_** | 1g | Always | _Split Mod_
+| **_Group Hologram_** | 1p | When the Harpy, Interstellar Travel, and Hell Trader are alive, 3 quests for the Interstellar Traveler have been completed, and the Hell Trader has moved in.
 
 # Interstellar Traveler
 
@@ -63,6 +63,7 @@ _Items in Italics denote a modded item_
 | Item | Price | Availability | Extra info
 | :--  | :--   | :--          | :--
 | **_Interstellar Pistol_** | 10g | After Skeletron has been defeated and the Arms Dealer is present
+| **_Interstellar Crossbow_** | 30g | After any Mechanical Boss has been defeated
 | **_Plasma Rifle_** | 40g | After Plantera has been defeated
 | **_Interstellar SMG_** | 35g | After Plantera has been defeated
 | **_AGM Missile Launcher_** | 30g | After Golem has been defeated and the Cyborg is present
@@ -126,6 +127,7 @@ _Items in Italics denote a modded item_
 
 The Hell Trader can be found in the Underworld. She will act similarly to the Skeleton Merchant. Once in Hardmode, the player can ask her to move into a house.
 She sells hell related things and some more.
+If the Hell Trader has not moved in, random shop items will be missing. Which items are available will be randomly selected each time the Hell Trader spawns.
 
 ## Shop
 Item, Price, Availability, Extra info
@@ -136,7 +138,7 @@ _Items in Italics denote a modded item_
 | :--  | :--   | :--          | :--
 | **Obsidian Rose** | 5g | Always
 | **Magma Stone** | 10g | Always
-| **Demon Scythe** | 25g | After the Eye of Cthulhu has been defeated
+| **Demon Scythe** | 25g | After Skeletron has been defeated
 | **Shadow Key** | 7g 50s | After Skeletron has been defeated
 | **Cascade** | 9g | After Skeletron has been defeated
 | **_Timon's Axe_** | 10g | After Skeletron has been defeated
@@ -148,8 +150,8 @@ _Items in Italics denote a modded item_
 | **_Quietus_** | 50g | After Golem has been defeated
 | **Ash Block** | 70g | Always
 | **Obsidian Brick** | 1s | Always
-| **Hellstone** | 1s 50c | Hardmode
-| **Hellstone Brick** | 2s | Hardmode
+| **Hellstone** | 12s 50c | Hardmode
+| **Hellstone Brick** | 10s | Hardmode
 | **Living Fire Block** | 50c | Hardmode
 | **Demon Torch** | 10c | Always
 | **Fire Blossom** | 1g | Always
