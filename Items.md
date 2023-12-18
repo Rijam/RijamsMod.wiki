@@ -1,9 +1,9 @@
 ***
-This page is up to date with [v1.2.0.0](https://github.com/Rijam/RijamsMod/releases)
+This page is up to date with [v1.2.4.0](https://github.com/Rijam/RijamsMod/releases)
 ***
 
 # Weapons
-There are currently 65 new weapons. 12 Melee, 9 Ranged, 23 Magic, 21 Summoner.
+There are currently 70 new weapons. 12 Melee, 10 Ranged, 25 Magic, 23 Summoner.
 
 ## Melee
 
@@ -41,6 +41,7 @@ There are currently 65 new weapons. 12 Melee, 9 Ranged, 23 Magic, 21 Summoner.
 ### Bows
 
 * Stockade Crossbow
+* Interstellar Crossbow
 
 ### Guns
 
@@ -96,6 +97,11 @@ There are currently 65 new weapons. 12 Melee, 9 Ranged, 23 Magic, 21 Summoner.
 * Nebula Lantern
 * Aether Lantern
 
+### Other
+
+* Mini Guster
+* Frosty Guster
+
 ## Summon
 
 ### Minions
@@ -131,7 +137,9 @@ There are currently 65 new weapons. 12 Melee, 9 Ranged, 23 Magic, 21 Summoner.
 
 ### Healing Support
 
+* Granite Elemental Cudgel
 * Sanity Flower Cudgel
+* Gleaming Fungus Cudgel
 * Radiant Lantern Cudgel
 
 # Ammo
@@ -168,6 +176,7 @@ There are currently 42 new accessories.
 ## Offense
 
 * Ammo Pouch
+* Morpha's Ring
 * Obsidian Pygmy Necklace
 * Control Glove
 * Legion Scarf
@@ -188,6 +197,7 @@ There are currently 42 new accessories.
 
 ## Defense
 
+* Aspis
 * Frosty Rose
 * Obsidian Frost Skull Rose
 * Gelid Skull Rose
@@ -211,14 +221,14 @@ There are currently 42 new accessories.
 # Armor
 
 * Pumpkin Hat
-* Skyware armor (set)
+* Skyware armor (set with one helmet for each class)
 * Dilapidated Crimson armor (set)
 * Infernic armor (set)
 * Godsent King armor (set)
 * Godsent Queen armor (set)
 * Shroomite Visor
 * Festive armor (set)
-* Red Skyware armor (set)
+* Red Skyware armor (set with one helmet for each class)
 * Mecha armor (set) [Unobtainable]
 
 # Vanity items
