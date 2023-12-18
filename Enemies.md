@@ -1,5 +1,5 @@
 ***
-This page is up to date with [v1.2.0.2](https://github.com/Rijam/RijamsMod/releases)
+This page is up to date with [v1.2.4.0](https://github.com/Rijam/RijamsMod/releases)
 ***
 
 # Pre-Hardmode
@@ -10,6 +10,12 @@ A flying enemy that blows a gust of wind at the player. It doesn't deal much dam
 
 ### Spawn Condition
 Angry Gusters can spawn any time in the space layer. They are more likely to spawn if it is raining and/or it is a Windy Day. There can only be a maximum of 3 Angry Gusters alive at a time.
+
+### Drops
+
+| Item | Chance | Extra info
+| :--  | :--    | :--          
+| _Mini Guster_ | 1 in 7 chance (14.29%) |
 
 ## Dark Soldier
 
@@ -54,7 +60,7 @@ Same drops as [Angry Bones](https://terraria.wiki.gg/wiki/Angry_Bones). Addition
 | :--  | :--    | :--          
 | _Stockade Crossbow_ | 1 in 15 chance (6.67%) |
 
-### Skeleton Gunner
+## Skeleton Gunner
 
 A Skeleton with a ranged attack. Shoots bullet at the player.
 
