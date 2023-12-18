@@ -1,5 +1,5 @@
 ***
-This page is up to date with [v1.2.0.2](https://github.com/Rijam/RijamsMod/releases)
+This page is up to date with [v1.2.4.0](https://github.com/Rijam/RijamsMod/releases)
 ***
 
 # Crafting
@@ -13,16 +13,13 @@ _Items in Italics denote a modded item_
 | :--  | :--    | :-- 
 | **Slime Staff** | 500 Gel, 5 Wood, 1 Fallen Star @ Any Anvil
 | **Snow Globe** | 5 Glass, 5 Snow Blocks, 5 Souls of Light, 5 Souls of Night @ Mythril Anvil
-| **Putrid Scent** | 1 Flesh Knuckles, 5 Vile Powder @ Demon Altar
-| **Flesh Knuckles** | 1 Putrid Scent, 5 Vicious Powder @ Demon Altar
-| **Band of Starpower** | 1 Panic Necklace, 5 Vile Powder @ Demon Altar
-| **Panic Necklace** | 1 Band of Starpower, 5 Vicious Powder @ Demon Altar
 | **Leather** | 5 Vertebra @ Workbench
 | **Rainbow String** | 1 White String, 1 Living Rainbow Dye @ by hand
 | **Rainbow String** | 1 White String, 1 Rainbow Hair Dye @ by hand
 | **Sunplate Block** | 1 _Sunplate Pillar Block_ @ by hand
-| **Wand of Sparking** | 1 _Hot Stick_, 2 Torch, 1 Fallen Star @ Anvil
+| **Wand of Sparking** | 1 _Hot Stick_, 99 Torch, 2 Fallen Star @ Anvil
 | **Blue Berries** | 3 _Fresh Blueberry_ @ by hand
+| **Seafood Dinner** | 2 _HornetTail_ @ Cooking Pot
 | **Flesh Block** | _Caught Harpy_ OR _Caught Hell Trader_ OR _Caught Interstellar Traveler_ @ Meat Grinder
 
 # Enemy Drops
@@ -69,9 +66,15 @@ _Items in Italics denote a modded item_
 | All **Desert Ghoul**s | Ancient Cloth | 1 in 10 chance (10% chance) | 1-3
 | **Giant Tortoise** and **Ice Tortoise** | Turtle Shell | 1 in 34 chance [Expert: 1 in 17]
 | **Hoplite** | _Lonkhe Jousting Lance_ | 1 in 20 chance
-| **Granite Golem** | Granitization | 1 in 20 chance
+| **Hoplite** | _Aspis_ | 1 in 10 chance
+| **Granite Golem** | _Granitization_ | 1 in 20 chance
+| **Granite Golem** | _Granite Elemental Cudgel_ | 1 in 20 chance
+| **Granite Elemental** | _Granite Elemental Cudgel_ | 1 in 4 chance
 | **Angry Bones** | _Bone Head Jousting Lance_ | 1 in 30 chance
 | **Paladin** | _Fallen Paladin Cudgel | 1 in 10 chance
+| **King Slime** | _Morpha's Ring_ | 1 in 7 chance | Not expert mode.
+| **Eater of Worlds** | _Odd Device_ | Always if the Interstellar Traveling has not moved in ever. | Hidden in the Bestiary.
+| **Brain of Cthulhu** | _Odd Device_ | Always if the Interstellar Traveling has not moved in ever. | Hidden in the Bestiary.
 | **Queen Slime** | _Crystal Cluster Cudgel_ | 1 in 4 chance | Not expert mode.
 | **Deerclops** | _Star Caller Staff_ | 1 in 4 chance | Not expert mode.
 | **Deerclops** | _Sanity Flower Cudgel_ | 1 in 4 chance | Not expert mode.
@@ -106,7 +109,7 @@ _Items in Italics denote a modded item_
 | **Demolitionist** | **Bomb Fish** | 10s | After the Angler has been rescued
 | **Demolitionist** | **Scarab Bomb** | 15s | After Eye of Cthulhu has been defeated
 | **Demolitionist** | **Dry Bomb** | 25s | After the _Hell Trader_ has moved in and is present
-| **Demolitionist** | **Beenade** | 2s | After the Queen Been has been defeated
+| **Demolitionist** | **Beenade** | 2s | After the Queen Bee has been defeated
 | **Demolitionist** | **Molotov Cocktail** | 5s | After the Skeletron has been defeated
 | **Demolitionist** | **Explosives** | 5s | After the Mechanic has been rescued
 | **Demolitionist** | **Detonator** | 1g | Always
@@ -123,6 +126,7 @@ _Items in Italics denote a modded item_
 | **Zoologist** | **_Stardust Dragon Crest_** | ? | After defeating the Stardust Pillar
 | **Zoologist** | **_Snugget Pet License_** | ? | After 60% Bestiary completion and Interstellar Traveler is present
 | **Traveling Merchant** | **_Strange Roll_** | 1g | After Eye of Cthulhu has been defeated and 1 in 5 chance (20% chance)
+| **Traveling Merchant** | **_Looping Oil_** | 5g | After defeating any early game boss and 1 in 5 chance (20% chance). 100% if the Black or Yellow Counterweight are being sold.
 
 # Items
 
@@ -140,6 +144,8 @@ _Items in Italics denote a modded item_
 * Treasure Bag (Eye of Cthulhu): Drops _Bloody Arrow_, 20-50
 * Wood Crate & Pearlwood Crate: Drops _Belt_, 1 in 10 chance
 * Golden Lockbox: Drops _Cobalt Protector Cudgel_, 1 in 7 chance
+* Treasure Bag (King Slime): Drops _Morpha's Ring_, 1 in 4 chance
+* Treasure Bag (Eye of Cthulhu): Drops _Bloody Arrow_, 20-50
 * Treasure Bag (Queen Slime): Drops _Crystal Cluster Cudgel_, 1 in 4 chance
 * Treasure Bag (Deerclops): Drops _Star Caller Staff_, 1 in 4 chance
 * Treasure Bag (Deerclops): Drops _Sanity Flower Cudgel_, 1 in 4 chance
