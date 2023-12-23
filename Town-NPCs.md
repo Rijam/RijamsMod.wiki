@@ -4,6 +4,13 @@ This page is up to date with [v1.2.4.0](https://github.com/Rijam/RijamsMod/relea
 
 # Harpy
 
+![Harpy](https://github.com/Rijam/RijamsMod/assets/11262234/14bce712-e96e-4aa4-ae98-60a0a012347e)
+
+![Harpy_FirstRescued](https://github.com/Rijam/RijamsMod/assets/11262234/ef0632a2-18b2-422f-8b63-e447a7a69271)
+![Shimmered_Harpy](https://github.com/Rijam/RijamsMod/assets/11262234/3a924b0f-53b2-46c6-b09d-98fbfb240b6b)
+![Shimmered_Harpy_Party](https://github.com/Rijam/RijamsMod/assets/11262234/4e32446d-710e-4b85-95ec-9daa1df1e7fd)
+![Shimmered_Harpy_FirstRescued](https://github.com/Rijam/RijamsMod/assets/11262234/9ba40667-828c-4658-9067-a930923b81b2)
+
 The Harpy will spawn unconscious in sky/space. Right click her to rescue her.
 She sells sky related things and some more.
 
@@ -49,6 +56,13 @@ _Items in Italics denote a modded item_
 | **_Group Hologram_** | 1p | When the Harpy, Interstellar Travel, and Hell Trader are alive, 3 quests for the Interstellar Traveler have been completed, and the Hell Trader has moved in.
 
 # Interstellar Traveler
+
+![InterstellarTraveler](https://github.com/Rijam/RijamsMod/assets/11262234/a58008ba-9533-4c41-8826-df7897c8b92d)
+
+![InterstellarTraveler_AllQuestsCompleteParty](https://github.com/Rijam/RijamsMod/assets/11262234/67a6fbc0-d06c-4d63-bb2d-818e07812334)
+![InterstellarTraveler_Ornithophobia](https://github.com/Rijam/RijamsMod/assets/11262234/b9af3f81-8098-479b-8114-01c20e5e01ab)
+![Shimmered_InterstellarTraveler](https://github.com/Rijam/RijamsMod/assets/11262234/2fddf92a-69fe-4ea5-91ba-07efaf491c49)
+![Shimmered_InterstellarTraveler_Party](https://github.com/Rijam/RijamsMod/assets/11262234/c61838e8-26ab-44b0-92d7-4f769a574298)
 
 The Interstellar Traveler will arrive once the Eater of Worlds or Brain of Cthulhu has been defeated and the player has an _Odd Device_ in there inventory.
 She sells information accessories, weapons, and items from this mod.
@@ -125,6 +139,15 @@ _Items in Italics denote a modded item_
 
 # Hell Trader
 
+![HellTrader](https://github.com/Rijam/RijamsMod/assets/11262234/2d5875ce-8d06-4a83-a4b3-ddfc4c8baf7b)
+
+![HellTrader_Town](https://github.com/Rijam/RijamsMod/assets/11262234/69856565-647a-46d9-b736-84134986decd)
+![HellTrader_TownParty](https://github.com/Rijam/RijamsMod/assets/11262234/0c951bb9-4f49-4faa-979d-a92abffdcdf0)
+![Shimmered_HellTrader](https://github.com/Rijam/RijamsMod/assets/11262234/3693fee6-c3c6-4ce1-9da7-a8e221282eb7)
+![Shimmered_HellTrader_Town](https://github.com/Rijam/RijamsMod/assets/11262234/b5f205c0-a9f6-4a4a-95d5-6ce9acb3a81b)
+![Shimmered_HellTrader_TownParty](https://github.com/Rijam/RijamsMod/assets/11262234/8f4cb15e-4e63-42ff-92e0-f4c2800697ac)
+
+
 The Hell Trader can be found in the Underworld. She will act similarly to the Skeleton Merchant. Once in Hardmode, the player can ask her to move into a house.
 She sells hell related things and some more.
 If the Hell Trader has not moved in, random shop items will be missing. Which items are available will be randomly selected each time the Hell Trader spawns.
@@ -171,5 +194,14 @@ _Items in Italics denote a modded item_
 | **_Hell Trader's Trousers_** | 5g | Once the Hell Trader has moved in
 
 # Snugget
+
+![Snugget_Blue](https://github.com/Rijam/RijamsMod/assets/11262234/e49521ce-04d4-4e60-b99e-b10bac1ba2fd)
+![Snugget_DarkBlue](https://github.com/Rijam/RijamsMod/assets/11262234/e814a87b-5da7-4a14-a060-1e91a30c94ef)
+![Snugget_Gray](https://github.com/Rijam/RijamsMod/assets/11262234/16a02bb9-3605-480c-ac1a-363ab8857210)
+![Snugget_Green](https://github.com/Rijam/RijamsMod/assets/11262234/533cfdc1-fc45-47eb-87b7-a8a8603d3f87)
+![Snugget_Orange](https://github.com/Rijam/RijamsMod/assets/11262234/9c035ba0-6e41-4faf-ae89-7b8d80d41621)
+![Snugget_Purple](https://github.com/Rijam/RijamsMod/assets/11262234/4633a26b-b308-4beb-b612-6d211d51b5da)
+![Snugget_Red](https://github.com/Rijam/RijamsMod/assets/11262234/7c54b7e3-1aa2-492b-9d48-37efe6fa0329)
+![Snugget_Yellow](https://github.com/Rijam/RijamsMod/assets/11262234/6c00c7f0-6e23-4eb9-905b-b4acaf565275)
 
 This is a Town Pet and will move in when a _Snugget Pet License_ is used in the world. The _Snugget Pet License_ is sold by the Zoologist at 60% Bestiary completion.
