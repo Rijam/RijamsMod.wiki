@@ -1,9 +1,9 @@
 ***
-This page is up to date with [v1.2.4.0](https://github.com/Rijam/RijamsMod/releases)
+This page is up to date with [v1.2.8.0](https://github.com/Rijam/RijamsMod/releases)
 ***
 
 # Weapons
-There are currently 70 new weapons. 12 Melee, 10 Ranged, 25 Magic, 23 Summoner.
+There are currently 85 new weapons. 25 Melee, 10 Ranged, 26 Magic, 25 Summoner.
 
 ## Melee
 
@@ -25,9 +25,20 @@ There are currently 70 new weapons. 12 Melee, 10 Ranged, 25 Magic, 23 Summoner.
 ### Jousting Lances
 
 * Wooden Jousting Lance
+* Boreal Wood Jousting Lance
+* Palm Wood Jousting Lance
+* Rich Mahogany Jousting Lance
+* Ebonwood Jousting Lance
+* Shadewood Jousting Lance
+* Ash Wood Jousting Lance
 * Lonkhe Jousting Lance
 * Bone Head Jousting Lance
+* Dark Jousting Lance
+* Pealwood Jousting Lance
+* Sulfuric Jousting Lance
 * Horseman's Jousting Lance
+* Candy Cane Jousting Lance
+* Ethereal Jousting Lance
 * Solar Jousting Lance
 
 ### Other Melee Weapons
@@ -101,6 +112,7 @@ There are currently 70 new weapons. 12 Melee, 10 Ranged, 25 Magic, 23 Summoner.
 
 * Mini Guster
 * Frosty Guster
+* Stumble
 
 ## Summon
 
@@ -122,6 +134,7 @@ There are currently 70 new weapons. 12 Melee, 10 Ranged, 25 Magic, 23 Summoner.
 * Belt
 * Vile Whip
 * Vicious Whip
+* Tail o' Three Cats
 * Sulfuric Whip
 * Forbidden Whip
 * Festive Whip
@@ -141,6 +154,10 @@ There are currently 70 new weapons. 12 Melee, 10 Ranged, 25 Magic, 23 Summoner.
 * Sanity Flower Cudgel
 * Gleaming Fungus Cudgel
 * Radiant Lantern Cudgel
+
+### Other
+
+* Stumble
 
 # Ammo
 
@@ -177,6 +194,7 @@ There are currently 42 new accessories.
 
 * Ammo Pouch
 * Morpha's Ring
+* Looping Oil
 * Obsidian Pygmy Necklace
 * Control Glove
 * Legion Scarf
@@ -187,6 +205,7 @@ There are currently 42 new accessories.
 * Hailfire Pygmy Scarf
 * Destroyer Cuffs
 * Rocket Booster
+* Side Effects
 * Yoyo Backpack
 * Reinforced Summoner's Glove
 * Daybreak Stone
@@ -198,11 +217,14 @@ There are currently 42 new accessories.
 ## Defense
 
 * Aspis
+* Ecranche Shield
+* Grand Guard Shield
 * Frosty Rose
 * Obsidian Frost Skull Rose
 * Gelid Skull Rose
 * Rose of Fire and Ice
 * Stellar Shield
+* Heater Sheild
 * Citadel
 
 ## Miscellaneous
@@ -210,9 +232,13 @@ There are currently 42 new accessories.
 * Small Glow Ring
 * Life Sapper Ring
 * Mana Sapper Ring
+* Band of Life Sapping
+* Band of Mana Sapping
 * Large Glow Ring
+* Peak Performance Ring
 * Burglar's Ring
 * Warrior Ring
+* Peak Warrior Ring
 * Breathing Pack
 * Fire Breathing Pack
 * Charm of Life
@@ -221,6 +247,7 @@ There are currently 42 new accessories.
 # Armor
 
 * Pumpkin Hat
+* Flinx Fur Hat & Flinx Fur Boots
 * Skyware armor (set with one helmet for each class)
 * Dilapidated Crimson armor (set)
 * Infernic armor (set)
@@ -229,7 +256,6 @@ There are currently 42 new accessories.
 * Shroomite Visor
 * Festive armor (set)
 * Red Skyware armor (set with one helmet for each class)
-* Mecha armor (set) [Unobtainable]
 
 # Vanity items
 
@@ -250,7 +276,11 @@ There are currently 42 new accessories.
 # Fishing
 
 * Wild Bait
+* Fungi Eel
 * Hornet Tail
+* Spinner Bobber
+* Trap Bobber
+* Curiosity Lure
 
 # Consumables
 
@@ -273,6 +303,7 @@ There are currently 42 new accessories.
 
 * Information Anchor
 * Music Box (Outer Storage Warehouse)
+* Grindstone
 * Angry Guster Banner
 * Dark Soldier Banner
 * Strip Light
@@ -345,6 +376,8 @@ These items are not accessories
 * Harpy (caught NPC)
 * Interstellar Traveler (caught NPC)
 * Hell Trader (caught NPC)
+* Distortion Sphere [Unobtainable]
+* Swift Sphere [Unobtainable]
 * Debug - Display States
 * Debug - Odd Device Quest
 * Debug - Blank Display Quest
