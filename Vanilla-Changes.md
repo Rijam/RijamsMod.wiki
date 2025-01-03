@@ -1,5 +1,5 @@
 ***
-This page is up to date with [v1.2.4.0](https://github.com/Rijam/RijamsMod/releases)
+This page is up to date with [v1.2.8.0](https://github.com/Rijam/RijamsMod/releases)
 ***
 
 # Crafting
@@ -78,7 +78,9 @@ _Items in Italics denote a modded item_
 | **Queen Slime** | _Crystal Cluster Cudgel_ | 1 in 4 chance | Not expert mode.
 | **Deerclops** | _Star Caller Staff_ | 1 in 4 chance | Not expert mode.
 | **Deerclops** | _Sanity Flower Cudgel_ | 1 in 4 chance | Not expert mode.
+| **Deerclops** | _Tail o' Three Cats_ | 1 in 4 chance | Not expert mode.
 | **Empress of Light** | _Radiant Lantern Cudgel_ | 1 in 4 chance | Not expert mode.
+| **Empress of Light** | _Ethereal Jousting Lance_ | 1 in 4 chance | Not expert mode.
 
 # Town NPCs
 The following vanilla Town NPCs also sell:
@@ -133,20 +135,32 @@ _Items in Italics denote a modded item_
 * Coal now stacks to 9999.
 * Pharaoh's set turn into an armor set (configurable).
 * Ancient set turn into an armor set (configurable).
+* Flinx Fur Coat defense increased to 3 from 1 (configurable).
 * Pink Prickly Pear is edible. Gives Satiated.
 * Shadow Jousting Lance inflicts Shadowflame.
+* Dark Lance can shimmer transmute into the Dark Jousting Lance.
 * Stardust Armor set bonus buffed: +15% Whip speed (configurable).
 * Bee Greaves buffed: +1 Sentry capacity (configurable).
 * Whips will display their multihit penalty (configurable).
+* Jousting Lances use static invincibility instead of global invincibility (configurable).
 
 ## Grab Bags
 
 * Treasure Bag (Eye of Cthulhu): Drops _Bloody Arrow_, 20-50
 * Wood Crate & Pearlwood Crate: Drops _Belt_, 1 in 10 chance
 * Golden Lockbox: Drops _Cobalt Protector Cudgel_, 1 in 7 chance
+* Golden Lockbox: Drops _Stumble_, 1 in 10 chance
+* Obsidian Lockbox: Drops _Stumble_, 1 in 7 chance
 * Treasure Bag (King Slime): Drops _Morpha's Ring_, 1 in 4 chance
 * Treasure Bag (Eye of Cthulhu): Drops _Bloody Arrow_, 20-50
 * Treasure Bag (Queen Slime): Drops _Crystal Cluster Cudgel_, 1 in 4 chance
 * Treasure Bag (Deerclops): Drops _Star Caller Staff_, 1 in 4 chance
 * Treasure Bag (Deerclops): Drops _Sanity Flower Cudgel_, 1 in 4 chance
+* Treasure Bag (Deerclops): Drops _Tail o' Three Cats_, 1 in 4 chance
 * Treasure Bag (Empress of Light): Drops _Radiant Lantern Staff_, 1 in 4 chance
+* Treasure Bag (Empress of Light): Drops _Ethereal Jousting Lance_, 1 in 4 chance
+
+# Other
+
+* The Frost Legion event has a visual snowing effect (configurable).
+* The Snowballs thrown by the Snow Balla drop as items or don't place tiles (configurable).
