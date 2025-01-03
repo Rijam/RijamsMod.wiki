@@ -1,5 +1,5 @@
 ***
-This page is up to date with [v1.2.0.2](https://github.com/Rijam/RijamsMod/releases)
+This page is up to date with [v1.2.8.0](https://github.com/Rijam/RijamsMod/releases)
 ***
 
 Rijam's Mod adds a few Mod Calls
@@ -45,8 +45,9 @@ Similar to the vanilla ID.Sets. Set this for cross mod compatibility.
 
 | Call String	| Second Argument | Return Type | Info
 | :-- 	        | :--             | :--         | :--
-| `"AddItemToIsJoustingLance"` | `int` type | `bool` | Returns true if the type was added.
+| `"AddItemToIsJoustingLance"` | `int` type | `bool` | Returns true if the type was added. Used by the "Jousting Lances use Static Invincibility" to make the projectile use static invincibility instead of global.
 | `"AddItemToIsLanternWeapon"` | `int` type | `bool` | Returns true if the type was added. Used by the lantern weapons to draw behind the player's back arm.
 | `"AddItemToIsWhip"` | `int` type | `bool` | Returns true if the type was added.
 | `"AddTileToPianos"` | `int` type | `bool` | Returns true if the type was added. Used by the _Pianist's Glove_ to determine what a Piano is.
 | `"AddProjectileToRocketBoosterExtraUpdates"` | `int` type | `bool` | Returns true if the type was added. Used by the _Rocket Booster_ to add +1 extraUpdates to the projectile if the projectile has an extraUpdates of 0. After increasing the extraUpdates, the velocity will be halved.
+| `"AddProjectileToRocketBoosterExtraUpdatesBlackList"` | `int` type | `bool`| Returns true if the type was added. Used by the _Rocket Booster_ to not apply extra updates to anything in the list.
