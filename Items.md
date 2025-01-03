@@ -177,7 +177,7 @@ There are currently 85 new weapons. 25 Melee, 10 Ranged, 26 Magic, 25 Summoner.
 
 # Accessories
 
-There are currently 42 new accessories.
+There are currently 58 new accessories.
 
 ## Movement
 
