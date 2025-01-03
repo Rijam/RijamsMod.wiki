@@ -292,6 +292,7 @@ There are currently 58 new accessories.
 * Flask of Oil
 * Snugget Pet License
 * Flask of Sulfuric Acid
+* Frenzy Potion
 * Fury Potion
 * Support Potion
 * Soaring Potion
