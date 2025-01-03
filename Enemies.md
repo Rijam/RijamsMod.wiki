@@ -1,6 +1,8 @@
 ***
-This page is up to date with [v1.2.4.0](https://github.com/Rijam/RijamsMod/releases)
+This page is up to date with [v1.2.8.0](https://github.com/Rijam/RijamsMod/releases)
 ***
+
+All enemies in Rijam's Mod are susceptible to Confused.
 
 # Pre-Hardmode
 
@@ -19,7 +21,7 @@ Angry Gusters can spawn any time in the space layer. They are more likely to spa
 
 ## Dark Soldier
 
-A fighter type enemy that shoots bouncing fireballs at the player.
+A fighter type enemy that shoots bouncing fireballs at the player. Its stats are decreased while in Pre-Hardmode in Don't Dig Up worlds.
 
 ### Spawn Condition
 
@@ -121,7 +123,7 @@ Spawns during the Frost Legion.
 
 ## Sir Slush
 
-A Frost Legion member who throws powerful, icy snowballs. The snowballs will Freeze the player for 1 second if hit. In Expert Mode, the snowballs also inflict Chilled for 10 seconds.
+A Frost Legion member who throws powerful, icy snowballs. The snowballs will Freeze the player for 1 second if hit. In Expert Mode, the snowballs also inflict Chilled for 10 seconds. Sir Slush is invincible while idle; it can only take damage while preparing to attack and while attacking.
 
 ### Spawn Condition
 
